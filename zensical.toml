@@ -2,6 +2,7 @@
 site_name = "Credit Scoring MLOps"
 site_description = "Support de soutenance : modèle, API, application, monitoring et déploiement MLOps."
 site_author = "Olivier"
+site_url = "https://olivierbinder.github.io/Credit_scoring"
 docs_dir = "docs"
 site_dir = "site"
 extra_css = [

@@ -2,6 +2,16 @@ name: CI
 
 on:
   push:
+    # Les commits de documentation ne déclenchent ni la CI ni, par ricochet, le CD
+    # (le CD s'arme à la fin de la CI et republierait le Space Hugging Face, ce qui
+    # relancerait un build de l'application). ".github/workflows/**" est inclus pour
+    # que la présente modification et l'ajout du workflow de documentation ne
+    # déclenchent pas non plus la chaîne.
+    paths-ignore:
+      - "docs/**"
+      - "**/*.md"
+      - "zensical.toml"
+      - ".github/workflows/**"
 
 jobs:
   lint:
